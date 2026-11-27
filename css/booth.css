@@ -87,7 +87,7 @@ p { margin: 0 0 1em; }
 .soon { font-family: var(--type); font-size: 14px; color: var(--ink-soft); }
 .solved-stamp { display: none; }
 .is-solved .solved-stamp {
-  display: block; position: absolute; right: 14px; top: 26px; transform: rotate(-8deg);
+  display: block; position: absolute; right: 10px; top: -4px; transform: rotate(-6deg);
   color: var(--stamp); border: 3px solid var(--stamp); font: 700 15px/1 var(--type);
   padding: 6px 10px; letter-spacing: .12em; border-radius: var(--r1); background: rgba(244,239,228,.6);
 }
@@ -175,7 +175,7 @@ p { margin: 0 0 1em; }
 .foot button { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }
 
 /* Pages légales */
-.legal { padding: 26px 0; }
+.legal { padding-top: 26px; padding-bottom: 26px; }
 .legal h2 { font-size: 18px; }
 .todo { background: #f6e3b4; padding: 0 4px; }
 

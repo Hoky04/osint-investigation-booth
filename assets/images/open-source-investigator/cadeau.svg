@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Visuel publicitaire : un paquet cadeau doré et le texte « 500 € à gagner »">
+  <rect width="600" height="340" fill="#f1d54a"/>
+  <rect x="210" y="130" width="180" height="140" fill="#d23b3b"/><rect x="290" y="130" width="20" height="140" fill="#f7f1d0"/>
+  <rect x="200" y="110" width="200" height="30" fill="#b52e2e"/><rect x="290" y="110" width="20" height="30" fill="#f7f1d0"/>
+  <text x="300" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="900" fill="#1b1b1b">500 € À GAGNER</text>
+  <text x="300" y="310" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#1b1b1b">Inscription par le lien en bio</text>
+</svg>

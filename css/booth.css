@@ -1,0 +1,196 @@
+/* Dossiers OSINT : habillage « dossier d'enquête » de l'interface commune. */
+:root {
+  --paper: #f4efe4;
+  --paper-2: #ebe3d2;
+  --kraft: #d8c49c;
+  --kraft-dark: #b89f70;
+  --ink: #1f2a44;
+  --ink-soft: #4d5873;
+  --stamp: #a63d2a;
+  --ok: #2f6b3f;
+  --line: #c9bc9f;
+  --focus: #1f5fbf;
+  --type: "Courier New", Courier, "Nimbus Mono PS", ui-monospace, monospace;
+  --text: "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --r1: 2px;
+  --r2: 4px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.55 var(--text);
+}
+img, svg { max-width: 100%; display: block; }
+a { color: var(--ink); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--focus); outline-offset: 2px;
+}
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 12px; top: 12px; background: var(--paper); padding: 8px; z-index: 50; }
+
+/* En-tête */
+.top {
+  border-bottom: 1px solid var(--line);
+  background: var(--paper-2);
+}
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 58px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--type); font-weight: 700; letter-spacing: .02em; }
+.brand svg { width: 30px; height: 30px; }
+.event { font-family: var(--type); font-size: 13px; color: var(--ink-soft); text-align: right; }
+.crumb { font-family: var(--type); font-size: 14px; text-decoration: none; }
+.crumb::before { content: "< "; }
+
+h1, h2, h3 { font-family: var(--type); line-height: 1.2; margin: 0 0 .5em; }
+h1 { font-size: clamp(26px, 6vw, 38px); letter-spacing: -.01em; }
+h2 { font-size: 21px; margin-top: 1.8em; }
+h3 { font-size: 17px; }
+p { margin: 0 0 1em; }
+.lead { font-size: 19px; color: var(--ink-soft); }
+.label {
+  display: inline-block; font-family: var(--type); font-size: 13px; text-transform: uppercase;
+  letter-spacing: .08em; border: 1.5px solid currentColor; padding: 1px 7px; border-radius: var(--r1);
+}
+.label.easy { color: var(--ok); }
+.label.mid { color: #8a5a12; }
+.label.hard { color: var(--stamp); }
+
+/* Accueil : chemises cartonnées */
+.hero { padding: 34px 0 10px; }
+.dossiers { display: grid; gap: 22px; margin: 26px 0 34px; padding: 0; list-style: none; }
+.folder { position: relative; padding-top: 16px; }
+.folder::before {
+  content: attr(data-tab); position: absolute; top: 0; left: 0;
+  background: var(--kraft); border: 1px solid var(--kraft-dark); border-bottom: 0;
+  font-family: var(--type); font-size: 13px; padding: 2px 14px 4px; border-radius: var(--r2) var(--r2) 0 0;
+}
+.folder-body {
+  background: var(--kraft); border: 1px solid var(--kraft-dark); border-radius: 0 var(--r2) var(--r2) var(--r2);
+  padding: 18px 18px 20px;
+}
+.folder-body h2 { margin: 6px 0 6px; font-size: 24px; }
+.folder-body p { color: #3a3a3a; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; font-family: var(--type); font-size: 14px; margin-bottom: 10px; }
+.btn {
+  display: inline-block; font: 700 16px/1 var(--type); letter-spacing: .03em;
+  background: var(--ink); color: var(--paper); border: 2px solid var(--ink);
+  padding: 13px 18px; border-radius: var(--r2); text-decoration: none; cursor: pointer;
+}
+.btn:hover { background: #2c3a5e; }
+.btn.ghost { background: transparent; color: var(--ink); }
+.btn.ghost:hover { background: var(--paper-2); }
+.btn[disabled] { opacity: .55; cursor: not-allowed; }
+.soon { font-family: var(--type); font-size: 14px; color: var(--ink-soft); }
+.solved-stamp { display: none; }
+.is-solved .solved-stamp {
+  display: block; position: absolute; right: 14px; top: 26px; transform: rotate(-8deg);
+  color: var(--stamp); border: 3px solid var(--stamp); font: 700 15px/1 var(--type);
+  padding: 6px 10px; letter-spacing: .12em; border-radius: var(--r1); background: rgba(244,239,228,.6);
+}
+.howto { counter-reset: s; list-style: none; padding: 0; margin: 0 0 30px; }
+.howto li { counter-increment: s; padding: 10px 0 10px 44px; position: relative; border-top: 1px dashed var(--line); }
+.howto li::before {
+  content: counter(s, decimal-leading-zero); position: absolute; left: 0; top: 10px;
+  font: 700 16px var(--type); color: var(--stamp);
+}
+.fiction {
+  border: 1.5px dashed var(--ink-soft); padding: 12px 14px; font-size: 15px; border-radius: var(--r2);
+  margin-bottom: 30px; background: #f8f4ea;
+}
+
+/* Mission */
+.mission-head { padding: 26px 0 6px; }
+.brief {
+  background: #fbf8f1; border: 1px solid var(--line); border-left: 6px solid var(--stamp);
+  padding: 16px 18px; border-radius: var(--r2); margin: 18px 0;
+}
+.brief .question { font-family: var(--type); font-weight: 700; font-size: 18px; margin: 0; }
+.doc {
+  background: #fffdf8; border: 1px solid var(--line); padding: 18px; margin: 14px 0; border-radius: var(--r1);
+  font-size: 16px;
+}
+.doc header { font-family: var(--type); font-size: 13px; color: var(--ink-soft); border-bottom: 1px solid var(--line); padding-bottom: 8px; margin-bottom: 12px; }
+.doc header strong { color: var(--ink); font-size: 14px; }
+.doc .sign { font-family: var(--type); font-size: 14px; margin: 0; }
+.doc.statement { background: #f7f3ea; }
+.doc.statement blockquote { margin: 0 0 12px; font-family: Georgia, "Times New Roman", serif; font-size: 18px; font-style: italic; }
+.mono { font-family: var(--type); }
+.sources { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.source {
+  display: grid; grid-template-columns: 44px 1fr; gap: 12px; align-items: start;
+  background: #fbf8f1; border: 1px solid var(--line); padding: 14px; border-radius: var(--r2);
+  text-decoration: none;
+}
+.source:hover { border-color: var(--ink-soft); }
+.source .ico { width: 44px; height: 44px; border-radius: var(--r2); display: grid; place-items: center; font: 700 17px var(--type); color: #fff; }
+.source strong { display: block; font-family: var(--type); font-size: 17px; text-decoration: underline; text-underline-offset: 3px; }
+.source span { font-size: 15px; color: var(--ink-soft); }
+.note { font-size: 15px; color: var(--ink-soft); }
+
+.hints { display: grid; gap: 10px; }
+.hint { border: 1px solid var(--line); border-radius: var(--r2); background: #fbf8f1; }
+.hint button {
+  width: 100%; text-align: left; background: none; border: 0; padding: 14px 16px; cursor: pointer;
+  font: 700 16px var(--type); color: var(--ink); display: flex; justify-content: space-between; gap: 10px;
+}
+.hint button::after { content: "+"; font-size: 20px; line-height: 1; }
+.hint.is-open button::after { content: "-"; }
+.hint .hint-body { display: none; padding: 0 16px 14px; }
+.hint.is-open .hint-body { display: block; }
+
+.answer { background: var(--paper-2); border: 1px solid var(--line); padding: 18px; border-radius: var(--r2); margin: 12px 0 8px; }
+.answer label { display: block; font-family: var(--type); font-weight: 700; margin-bottom: 8px; }
+.flagbox { display: flex; align-items: stretch; border: 2px solid var(--ink); border-radius: var(--r2); background: #fffdf8; overflow: hidden; }
+.flagbox span { font: 700 16px var(--type); padding: 12px 6px 12px 10px; color: var(--ink-soft); display: flex; align-items: center; }
+.flagbox span:last-child { padding: 12px 10px 12px 2px; }
+.flagbox input { flex: 1; min-width: 0; border: 0; background: transparent; font: 17px var(--type); padding: 12px 2px; color: var(--ink); }
+.flagbox input:focus { outline: none; }
+.flagbox:focus-within { outline: 3px solid var(--focus); outline-offset: 2px; }
+.answer .hintline { font-size: 14px; color: var(--ink-soft); margin: 8px 0 14px; }
+.answer.is-solved .flagbox { border-color: var(--ok); }
+.answer.is-solved .btn { display: none; }
+.feedback { min-height: 1.5em; margin: 12px 0 0; font-weight: 600; }
+.feedback.ok { color: var(--ok); }
+.feedback.err { color: var(--stamp); }
+
+.solution { border: 2px solid var(--ok); background: #f3f6ef; padding: 18px; border-radius: var(--r2); margin: 22px 0; }
+.solution h2 { margin-top: 0; color: var(--ok); }
+.solution ol { padding-left: 22px; }
+.solution li { margin-bottom: 8px; }
+.flag-final { font: 700 18px var(--type); background: #fffdf8; border: 1px dashed var(--ok); padding: 10px 12px; display: inline-block; word-break: break-all; }
+
+/* Barre d'action fixe sur mobile */
+.dock { position: sticky; bottom: 0; background: var(--paper-2); border-top: 1px solid var(--line); padding: 10px 0; margin-top: 30px; z-index: 5; }
+.dock .wrap { display: flex; gap: 10px; }
+.dock .btn { flex: 1; text-align: center; }
+@media (min-width: 760px) { .dock { position: static; background: none; border: 0; } .dock .btn { flex: 0 0 auto; } }
+
+/* Pied de page */
+.foot { border-top: 1px solid var(--line); margin-top: 40px; padding: 18px 0 40px; font-size: 14px; color: var(--ink-soft); }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
+.foot button { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }
+
+/* Pages légales */
+.legal { padding: 26px 0; }
+.legal h2 { font-size: 18px; }
+.todo { background: #f6e3b4; padding: 0 4px; }
+
+/* Écran de chargement : un tampon qui s'imprime */
+#loader { display: none; }
+#loader.is-on {
+  display: grid; place-items: center; position: fixed; inset: 0; background: var(--paper); z-index: 100;
+  transition: opacity .25s ease;
+}
+#loader.is-off { opacity: 0; }
+#loader .stamp {
+  font: 700 24px/1 var(--type); letter-spacing: .18em; color: var(--stamp);
+  border: 4px solid var(--stamp); padding: 12px 18px; border-radius: var(--r1);
+  transform: rotate(-7deg) scale(1.6); opacity: 0; animation: stamp .42s cubic-bezier(.2,.9,.3,1.2) .08s forwards;
+}
+#loader .stamp small { display: block; font-size: 11px; letter-spacing: .3em; margin-top: 6px; text-align: center; }
+@keyframes stamp { to { transform: rotate(-7deg) scale(1); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { #loader { display: none !important; } * { scroll-behavior: auto !important; } }

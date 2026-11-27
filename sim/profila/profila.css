@@ -1,0 +1,30 @@
+/* Profila : faux réseau professionnel. */
+:root { --p-bg: #eef1f4; --p-card: #fbfcfd; --p-ink: #1b2430; --p-soft: #5a6676; --p-accent: #2b4a6f; --p-line: #d9dfe6; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--p-bg); color: var(--p-ink); font: 16px/1.5 "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--p-accent); }
+.p-top { background: var(--p-accent); }
+.p-top .in { max-width: 720px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; }
+.p-logo { color: #fff; text-decoration: none; font: 800 22px/1 "Segoe UI", Arial, sans-serif; letter-spacing: -.01em; }
+.p-top nav a { color: #dce6f2; font-size: 14px; text-decoration: none; }
+.p-main { max-width: 720px; margin: 0 auto; padding: 16px; }
+.p-card { background: var(--p-card); border: 1px solid var(--p-line); border-radius: 6px; padding: 18px; margin-bottom: 14px; }
+.p-head { display: grid; grid-template-columns: 72px 1fr; gap: 14px; align-items: center; }
+.p-ini { width: 72px; height: 72px; border-radius: 6px; display: grid; place-items: center; background: #c9d4e0; color: var(--p-accent); font: 700 24px "Segoe UI", Arial, sans-serif; }
+h1 { font-size: 22px; margin: 0; }
+h2 { font-size: 18px; margin: 0 0 12px; }
+.p-title { margin: 2px 0 0; }
+.p-where { margin: 2px 0 0; color: var(--p-soft); font-size: 14px; }
+.p-exp { list-style: none; margin: 0; padding: 0; }
+.p-exp li { display: grid; grid-template-columns: 44px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--p-line); }
+.p-exp li:first-child { border-top: 0; padding-top: 0; }
+.p-co { width: 44px; height: 44px; border-radius: 4px; background: #dfe5ec; display: grid; place-items: center; font: 700 15px "Segoe UI", Arial, sans-serif; color: var(--p-soft); }
+.p-exp b { display: block; }
+.p-exp .dates { color: var(--p-soft); font-size: 14px; display: block; }
+.p-exp p { margin: 6px 0 0; font-size: 15px; }
+.p-skills { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.p-skills li { border: 1px solid var(--p-line); border-radius: 3px; padding: 4px 10px; font-size: 14px; background: #f3f6f9; }
+.p-search { display: flex; gap: 8px; }
+.p-search input { flex: 1; min-width: 0; padding: 11px 12px; font-size: 16px; border: 1px solid var(--p-line); border-radius: 4px; }
+.p-search button { padding: 11px 16px; font-size: 15px; font-weight: 700; color: #fff; background: var(--p-accent); border: 0; border-radius: 4px; cursor: pointer; }
+.k-private { color: var(--p-soft); font-size: 14px; }

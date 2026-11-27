@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Fake Company : dossier 02, enquête intermédiaire</title>
+  <meta name="description" content="Une cave en ligne vend des grands crus à -40 %. Trop beau ? Enquêtez sur l'entreprise, ses salariés et ses fournisseurs. Enquête OSINT fictive, 8 à 10 minutes.">
+  <meta property="og:title" content="The Fake Company : dossier 02">
+  <meta property="og:description" content="Des grands crus à -40 %. Qui vend quoi, vraiment ?">
+  <meta property="og:image" content="../../assets/images/og-image.png">
+  <link rel="icon" href="../../assets/logos/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../assets/logos/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../../assets/logos/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../css/booth.css">
+  <script src="../../js/booth.js" defer></script>
+  <script src="reponses.js" defer></script>
+</head>
+<body data-page="mission">
+  <div id="loader" aria-hidden="true"><div class="stamp">DOSSIER 02<small>OUVERT</small></div></div>
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="crumb" href="../../index.html">Tous les dossiers</a>
+      <span class="event">Dossier 02</span>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="mission-head">
+      <div class="meta"><span class="label mid">Intermédiaire</span><span>8 à 10 min</span><span>Enquête sur une entreprise</span></div>
+      <h1>The Fake Company</h1>
+      <p class="lead">Des grands crus à -40 %. Un site impeccable. Qui vend quoi, vraiment ?</p>
+    </section>
+
+    <div class="brief">
+      <p>Marc a acheté une caisse de grand cru sur un site de ventes privées. Avant de l'offrir, il veut savoir à qui il a affaire. Enquêtez sur l'entreprise, ses salariés et ses fournisseurs.</p>
+      <p class="question">Quelle est l'activité cachée de la Cave Valmoreau Privée ?</p>
+    </div>
+
+    <h2>La pièce du dossier</h2>
+
+    <article class="doc" id="fc-02">
+      <header>
+        <strong>MESSAGE REÇU</strong><br>
+        De : Marc Seguin<br>
+        Date : lundi 23 novembre 2026, 19h12<br>
+        Objet : Cave Valmoreau Privée, j'ai un doute
+      </header>
+      <p>Bonjour,</p>
+      <p>Le 14 octobre, j'ai acheté sur le site Cave Valmoreau Privée une caisse de six bouteilles de <strong>Château Montclaret 1990</strong>, un pomerol. C'est pour les 60 ans de mon père, en décembre. 540 € la caisse, « -40 % » d'après le site. Le colis est arrivé, tout a l'air parfait.</p>
+      <p>Je n'y connais rien en vin et je n'avais jamais entendu parler de ce vendeur. Avant d'offrir ces bouteilles, j'aimerais savoir à qui j'ai affaire. Vous pouvez regarder ?</p>
+      <p class="sign">Marc Seguin</p>
+    </article>
+
+    <p class="note"><strong>Trois mots utiles.</strong> Millésime : l'année de la récolte du vin. Pomerol : une appellation, c'est-à-dire une zone de production près de Libourne. Négociant : une maison qui achète du vin aux châteaux pour le revendre.</p>
+
+    <h2>Les sources à consulter</h2>
+    <p class="note">Ce sont de faux services, créés pour le jeu. Ils s'ouvrent dans cette fenêtre ; le bouton « Retour au dossier » vous ramène ici.</p>
+    <ul class="sources">
+      <li>
+        <a class="source" href="../../sim/valmoreau/index.html">
+          <span class="ico" style="background:#3d3326" aria-hidden="true">V</span>
+          <span><strong>Le site de la Cave Valmoreau Privée</strong><span>La boutique où Marc a acheté son vin.</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="source" href="../../sim/millesimo/index.html">
+          <span class="ico" style="background:#5a2a3a" aria-hidden="true">M</span>
+          <span><strong>Millesimo</strong><span>Une encyclopédie du vin : une fiche par domaine, avec son histoire et ses millésimes.</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="source" href="../../sim/profila/index.html">
+          <span class="ico" style="background:#2b4a6f" aria-hidden="true">P</span>
+          <span><strong>Profila</strong><span>Un réseau professionnel : chacun y raconte son parcours. On y cherche une personne par son nom.</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="source" href="../../sim/kiosk/index.html">
+          <span class="ico" style="background:#22615f" aria-hidden="true">K</span>
+          <span><strong>Kiosk</strong><span>Le réseau social où les marques et leurs clients se parlent en public.</span></span>
+        </a>
+      </li>
+    </ul>
+
+    <h2>Indices</h2>
+    <p class="note">Ouvrez-les si vous êtes bloqué. Ils ne retirent aucun point.</p>
+    <div class="hints">
+      <div class="hint">
+        <button type="button" aria-expanded="false">Indice 1 : par où commencer</button>
+        <div class="hint-body"></div>
+      </div>
+      <div class="hint">
+        <button type="button" aria-expanded="false">Indice 2 : les sources à croiser</button>
+        <div class="hint-body"></div>
+      </div>
+      <div class="hint">
+        <button type="button" aria-expanded="false">Indice 3 : pour conclure</button>
+        <div class="hint-body"></div>
+      </div>
+    </div>
+
+    <h2 id="repondre">Votre réponse</h2>
+    <form class="answer" id="answer-form" novalidate>
+      <label for="answer">L'activité cachée de la cave</label>
+      <div class="flagbox"><span aria-hidden="true">FLAG{</span><input id="answer" name="answer" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="answer-help feedback"><span aria-hidden="true">}</span></div>
+      <p class="hintline" id="answer-help">Un ou deux mots suffisent. Majuscules, accents et espaces ne comptent pas.</p>
+      <button class="btn" type="submit">Vérifier</button>
+      <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+    </form>
+
+    <section class="solution" id="solution" hidden></section>
+  </main>
+
+  <div class="dock"><div class="wrap"><a class="btn" href="#repondre">Donner ma réponse</a></div></div>
+
+  <footer class="foot">
+    <div class="wrap">
+      <a href="../../legal/cgu.html">Conditions d'utilisation</a>
+      <a href="../../legal/confidentialite.html">Confidentialité</a>
+      <span>Jeu fictif : personnes, entreprises et services inventés.</span>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var a = window.BOOTH_ANSWERS || { accept: {}, near: {}, cipher: "", hints: [] };
+      Booth.mission({
+        id: "fake-company",
+        url: "scenarios/fake-company/index.html",
+        accept: a.accept,
+        near: a.near,
+        cipher: a.cipher,
+        hints: a.hints,
+        emptyMessage: "Écrivez une activité avant de valider.",
+        wrongMessage: "Ce n'est pas la réponse attendue. Que vend vraiment la cave ? Recoupez le produit, les salariés et les fournisseurs, ou ouvrez un indice."
+      });
+    });
+  </script>
+</body>
+</html>

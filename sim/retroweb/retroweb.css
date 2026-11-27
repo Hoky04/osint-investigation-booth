@@ -1,0 +1,21 @@
+/* Rétroweb : faux service d'archives du web. */
+:root { --r-bg: #eceae4; --r-ink: #222; --r-soft: #626262; --r-accent: #8a3b12; --r-line: #cfcbc2; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--r-bg); color: var(--r-ink); font: 16px/1.5 "Segoe UI", Roboto, Arial, sans-serif; }
+a { color: var(--r-accent); }
+.r-top { background: #222; color: #eceae4; }
+.r-top .in { max-width: 820px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.r-logo { color: #eceae4; text-decoration: none; font: 700 20px "Courier New", Courier, monospace; letter-spacing: .04em; }
+.r-logo span { color: #e0956a; }
+.r-main { max-width: 820px; margin: 0 auto; padding: 18px 16px; }
+h1 { font-size: 24px; margin: 0 0 8px; }
+.r-search { display: flex; gap: 8px; margin: 12px 0; }
+.r-search input { flex: 1; min-width: 0; padding: 11px 12px; font: 16px "Courier New", Courier, monospace; border: 1px solid var(--r-line); }
+.r-search button { padding: 11px 16px; font-weight: 700; color: #fff; background: var(--r-accent); border: 0; cursor: pointer; }
+.k-private { color: var(--r-soft); font-size: 14px; }
+.r-bar { background: #fff8e8; border-bottom: 2px solid #e0b46a; }
+.r-bar .in { max-width: 820px; margin: 0 auto; padding: 8px 16px; font: 13px/1.4 "Courier New", Courier, monospace; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.r-bar b { color: var(--r-accent); }
+.r-frame { max-width: 820px; margin: 14px auto 30px; padding: 0 16px; }
+.r-frame > .page { background: #fff; border: 1px solid var(--r-line); padding: 16px; }
+.r-tips { font-size: 14px; color: var(--r-soft); }

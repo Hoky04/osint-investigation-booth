@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Source Investigator : dossier 03, enquête difficile</title>
+  <meta name="description" content="Un photographe a disparu d'Internet et son compte publie des arnaques. Remontez ses traces et retrouvez-le. Enquête OSINT fictive, 10 à 15 minutes.">
+  <meta property="og:title" content="Open Source Investigator : dossier 03">
+  <meta property="og:description" content="Un compte qui change de voix. Un photographe introuvable. Où est-il passé ?">
+  <meta property="og:image" content="../../assets/images/og-image.png">
+  <link rel="icon" href="../../assets/logos/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../assets/logos/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../../assets/logos/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../css/booth.css">
+  <script src="../../js/booth.js" defer></script>
+  <script src="reponses.js" defer></script>
+</head>
+<body data-page="mission">
+  <div id="loader" aria-hidden="true"><div class="stamp">DOSSIER 03<small>OUVERT</small></div></div>
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="crumb" href="../../index.html">Tous les dossiers</a>
+      <span class="event">Dossier 03</span>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="mission-head">
+      <div class="meta"><span class="label hard">Difficile</span><span>10 à 15 min</span><span>Archives et pseudonymes</span></div>
+      <h1>Open Source Investigator</h1>
+      <p class="lead">Un compte qui change de voix. Un photographe introuvable. Où est-il passé ?</p>
+    </section>
+
+    <div class="brief">
+      <p>Malo Brunet, photographe de concerts, semble avoir disparu d'Internet. Remontez ses traces dans le temps : que lui est-il arrivé, et sous quel nom publie-t-il aujourd'hui ?</p>
+      <p class="question">Quel est le nouveau pseudo Kiosk de Malo Brunet ?</p>
+    </div>
+
+    <h2>La pièce du dossier</h2>
+
+    <article class="doc" id="osi-02">
+      <header>
+        <strong>MESSAGE REÇU</strong><br>
+        De : Sophie Lartigue<br>
+        Date : mardi 24 novembre 2026, 21h05<br>
+        Objet : Malo Brunet, je m'inquiète
+      </header>
+      <p>Bonjour,</p>
+      <p>Le 22 août, j'ai commandé à Malo Brunet, un photographe de concerts bordelais, un tirage du concert du 8 août au Hangar 9. J'ai payé 120 € sur sa boutique en ligne. Livraison prévue mi-septembre : rien reçu.</p>
+      <p>Son site ne répond plus et son compte Kiosk, <strong>@malo.flash</strong>, publie des « grands jeux » qui ne lui ressemblent pas. Quand j'ai réclamé, un autre compte m'a demandé 30 € de « frais d'envoi ». Je n'ai pas payé.</p>
+      <p>M'a-t-il arnaquée, ou lui est-il arrivé quelque chose ? J'aimerais au moins savoir où le joindre aujourd'hui.</p>
+      <p class="sign">Sophie Lartigue</p>
+    </article>
+
+    <h2>Les sources à consulter</h2>
+    <p class="note">Ce sont de faux services, créés pour le jeu. Ils s'ouvrent dans cette fenêtre ; le bouton « Retour au dossier » vous ramène ici.</p>
+    <ul class="sources">
+      <li>
+        <a class="source" href="../../sim/kiosk/malo.flash.html">
+          <span class="ico" style="background:#22615f" aria-hidden="true">K</span>
+          <span><strong>Le compte Kiosk @malo.flash</strong><span>Le compte que Sophie suivait. La recherche Kiosk permet d'en trouver d'autres.</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="source" href="../../sim/malobrunet/index.html">
+          <span class="ico" style="background:#444" aria-hidden="true">S</span>
+          <span><strong>Le site malobrunet.test</strong><span>La boutique où Sophie a passé commande.</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="source" href="../../sim/retroweb/index.html">
+          <span class="ico" style="background:#8a3b12" aria-hidden="true">R</span>
+          <span><strong>Rétroweb</strong><span>Un service d'archives : tapez l'adresse d'une page pour voir ses anciennes versions, par date.</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="source" href="../../sim/atelier/index.html">
+          <span class="ico" style="background:#4d5f2e" aria-hidden="true">A</span>
+          <span><strong>L'Atelier commun</strong><span>Un forum d'entraide entre créateurs : photographes, illustrateurs, artisans.</span></span>
+        </a>
+      </li>
+    </ul>
+
+    <h2>Indices</h2>
+    <p class="note">Ouvrez-les si vous êtes bloqué. Ils ne retirent aucun point.</p>
+    <div class="hints">
+      <div class="hint">
+        <button type="button" aria-expanded="false">Indice 1 : par où commencer</button>
+        <div class="hint-body"></div>
+      </div>
+      <div class="hint">
+        <button type="button" aria-expanded="false">Indice 2 : la piste à suivre</button>
+        <div class="hint-body"></div>
+      </div>
+      <div class="hint">
+        <button type="button" aria-expanded="false">Indice 3 : pour conclure</button>
+        <div class="hint-body"></div>
+      </div>
+    </div>
+
+    <h2 id="repondre">Votre réponse</h2>
+    <form class="answer" id="answer-form" novalidate>
+      <label for="answer">Le nouveau pseudo Kiosk de Malo</label>
+      <div class="flagbox"><span aria-hidden="true">FLAG{</span><input id="answer" name="answer" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="answer-help feedback"><span aria-hidden="true">}</span></div>
+      <p class="hintline" id="answer-help">Tapez le pseudo tel qu'il s'affiche, avec ou sans @. Majuscules, accents et points ne comptent pas.</p>
+      <button class="btn" type="submit">Vérifier</button>
+      <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+    </form>
+
+    <section class="solution" id="solution" hidden></section>
+  </main>
+
+  <div class="dock"><div class="wrap"><a class="btn" href="#repondre">Donner ma réponse</a></div></div>
+
+  <footer class="foot">
+    <div class="wrap">
+      <a href="../../legal/cgu.html">Conditions d'utilisation</a>
+      <a href="../../legal/confidentialite.html">Confidentialité</a>
+      <span>Jeu fictif : personnes, entreprises et services inventés.</span>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var a = window.BOOTH_ANSWERS || { accept: {}, near: {}, cipher: "", hints: [] };
+      Booth.mission({
+        id: "open-source-investigator",
+        url: "scenarios/open-source-investigator/index.html",
+        accept: a.accept,
+        near: a.near,
+        cipher: a.cipher,
+        hints: a.hints,
+        emptyMessage: "Écrivez un pseudo avant de valider.",
+        wrongMessage: "Ce n'est pas la réponse attendue. Remontez le temps, suivez Malo là où il a raconté son histoire, et vérifiez chaque compte candidat avant de conclure."
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Profila : trouver un professionnel</title>
+  <meta name="description" content="Profila, faux réseau professionnel du jeu Dossiers OSINT.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../sim.css">
+  <link rel="stylesheet" href="profila.css">
+  <script src="../../js/booth.js" defer></script>
+  <script src="../search.js" defer></script>
+</head>
+<body data-page="sim">
+  <div class="sim-banner"><span>Site fictif, créé pour un jeu d'enquête</span><a data-back data-root="../../" href="../../scenarios/fake-company/index.html">Retour au dossier</a></div>
+  <header class="p-top"><div class="in"><a class="p-logo" href="index.html">profila</a><nav><a href="index.html">Rechercher</a></nav></div></header>
+  <main class="p-main">
+    <section class="p-card">
+      <h1 style="margin-bottom:12px">Trouver un professionnel</h1>
+      <form class="p-search" id="p-form" role="search">
+        <label for="p-q" style="position:absolute;left:-999px">Nom, prénom ou entreprise</label>
+        <input id="p-q" type="search" placeholder="Nom, prénom ou entreprise" autocomplete="off">
+        <button type="submit">Chercher</button>
+      </form>
+      <ul class="sim-search-results" id="p-out" aria-live="polite"></ul>
+    </section>
+  </main>
+  <p class="sim-foot">Profila est un réseau fictif. Tous les profils sont inventés.</p>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      SimSearch({
+        form: "p-form", input: "p-q", output: "p-out",
+        tooShort: "Tapez au moins deux lettres.",
+        none: "Aucun profil ne correspond. Essayez le nom de famille seul, ou le nom de l'entreprise.",
+        index: [
+          { title: "Damien Roux", sub: "Responsable conditionnement et expéditions · Cave Valmoreau Privée · Bordeaux", url: "damien-roux.html", keys: ["damien roux", "roux", "damien", "valmoreau", "cave valmoreau privee", "conditionnement"] },
+          { title: "Victor Valmoreau", sub: "Fondateur · Cave Valmoreau Privée · Bordeaux", url: "victor-valmoreau.html", keys: ["victor valmoreau", "valmoreau", "victor", "cave valmoreau privee", "fondateur"] },
+          { title: "Léa Morin", sub: "Service clients · Cave Valmoreau Privée · profil visible par ses relations uniquement", keys: ["lea morin", "morin", "lea", "valmoreau", "cave valmoreau privee"] },
+          { title: "Damien Roussel", sub: "Chef de rayon · Lyon · profil visible par ses relations uniquement", keys: ["damien roussel", "roussel", "damien"] }
+        ]
+      });
+    });
+  </script>
+</body>
+</html>

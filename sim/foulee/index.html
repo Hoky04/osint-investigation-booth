@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Foulée : trouver un coureur</title>
+  <meta name="description" content="Foulée, fausse appli de course du jeu Dossiers OSINT : recherche de coureurs fictifs par pseudo.">
+  <link rel="icon" href="../../assets/logos/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../sim.css">
+  <link rel="stylesheet" href="foulee.css">
+  <script src="../../js/booth.js" defer></script>
+  <script src="../search.js" defer></script>
+</head>
+<body data-page="sim">
+  <div class="sim-banner"><span>Site fictif, créé pour un jeu d'enquête</span><a data-back data-root="../../" href="../../index.html">Retour au dossier</a></div>
+  <header class="f-top">
+    <div class="in"><a class="f-logo" href="index.html"><img src="logo.svg" alt="" width="26" height="26">Foulée</a></div>
+  </header>
+  <main class="f-main">
+    <section class="f-card">
+      <h1>Trouver un coureur</h1>
+      <p class="f-sub" style="margin-bottom:12px">Cherchez par pseudo ou par prénom. Seuls les profils publics affichent leurs sorties.</p>
+      <form class="f-search" id="f-form" role="search">
+        <label for="f-q" style="position:absolute;left:-999px">Pseudo ou prénom</label>
+        <input id="f-q" type="search" placeholder="Pseudo ou prénom" autocomplete="off" autocapitalize="off">
+        <button type="submit">Chercher</button>
+      </form>
+      <ul class="sim-search-results" id="f-out" aria-live="polite"></ul>
+    </section>
+    <section class="f-card">
+      <h2>Partagez vos sorties</h2>
+      <p class="f-sub">Branchez votre montre : chaque sortie est publiée automatiquement sur votre profil, avec sa carte et ses points de passage.</p>
+    </section>
+  </main>
+  <p class="sim-foot">Foulée est une application fictive. Tous les coureurs sont inventés.</p>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      SimSearch({
+        form: "f-form", input: "f-q", output: "f-out",
+        tooShort: "Tapez au moins deux lettres.",
+        none: "Aucun coureur ne correspond. Vérifiez l'orthographe du pseudo.",
+        index: [
+          { title: "jmarceau_run", sub: "Julien M. · Bordeaux · profil public", url: "jmarceau_run.html", keys: ["jmarceau_run", "julien", "julien m", "marceau"] },
+          { title: "jmarceau", sub: "Jeanne M. · Lille · profil privé", keys: ["jmarceau", "jeanne", "jeanne m", "marceau"] },
+          { title: "lea_trail33", sub: "Léa G. · Mérignac · profil privé", keys: ["lea_trail33", "lea", "lea g"] },
+          { title: "bdx_quais_runner", sub: "Bordeaux · profil privé", keys: ["bdx_quais_runner", "bdx", "runner"] }
+        ]
+      });
+    });
+  </script>
+</body>
+</html>

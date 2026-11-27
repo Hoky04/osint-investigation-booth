@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Photo : une route de campagne entre les vignes, de nuit, éclairée par les phares d'une voiture">
+  <rect width="600" height="340" fill="#1b2233"/>
+  <rect y="0" width="600" height="150" fill="#2a3550"/>
+  <path d="M0 150h600v190H0z" fill="#141a24"/>
+  <path d="M0 165 600 150v20L0 205zM0 230 600 175v18L0 275zM600 205 0 320v20h600z" fill="#222b1c"/>
+  <path d="M250 340 292 150h16l42 190z" fill="#3a3a3c"/>
+  <path d="M170 340 296 160h8l126 180z" fill="#f2e3b0" opacity=".28"/>
+  <path d="M298 340 299 300M300 280v-30M300 230v-24M300 192v-16" stroke="#efe6d2" stroke-width="4"/>
+  <circle cx="470" cy="60" r="2" fill="#e9e4d4"/><circle cx="120" cy="40" r="1.6" fill="#e9e4d4"/><circle cx="330" cy="30" r="1.4" fill="#e9e4d4"/>
+  <path d="M0 0h600v34H0zM0 306h600v34H0z" fill="#0c0e12" opacity=".9"/>
+  <rect x="270" y="296" width="60" height="10" rx="2" fill="#0c0e12"/>
+</svg>

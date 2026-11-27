@@ -1,0 +1,42 @@
+/* Cave Valmoreau Privée : faux site de ventes privées. */
+:root { --c-bg: #f5f0e6; --c-ink: #2a221a; --c-soft: #6e6253; --c-dark: #2a221a; --c-gold: #9c7f45; --c-line: #ddd2bf; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--c-bg); color: var(--c-ink); font: 16px/1.6 Georgia, "Times New Roman", serif; }
+a { color: var(--c-ink); }
+.c-top { background: var(--c-dark); color: #efe6d4; }
+.c-top .in { max-width: 900px; margin: 0 auto; padding: 14px 16px; display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; justify-content: space-between; }
+.c-brand { display: flex; align-items: center; gap: 10px; color: #efe6d4; text-decoration: none; letter-spacing: .14em; text-transform: uppercase; font-size: 15px; }
+.c-brand img { width: 40px; height: 40px; }
+.c-top nav { display: flex; flex-wrap: wrap; gap: 6px 18px; font: 14px "Segoe UI", Arial, sans-serif; }
+.c-top nav a { color: #efe6d4; text-decoration: none; }
+.c-top nav a[aria-current] { border-bottom: 1px solid var(--c-gold); }
+.c-main { max-width: 900px; margin: 0 auto; padding: 28px 16px; }
+h1 { font-weight: 400; font-size: clamp(28px, 6vw, 42px); line-height: 1.15; margin: 0 0 12px; }
+h2 { font-weight: 400; font-size: 24px; margin: 34px 0 10px; }
+.c-kicker { font: 12px "Segoe UI", Arial, sans-serif; letter-spacing: .2em; text-transform: uppercase; color: var(--c-gold); margin: 0 0 8px; }
+.c-lead { font-size: 19px; color: var(--c-soft); }
+.c-sign { font-style: italic; }
+.c-sale { display: grid; gap: 22px; align-items: center; background: #fbf8f2; border: 1px solid var(--c-line); padding: 20px; }
+@media (min-width: 700px) { .c-sale { grid-template-columns: 220px 1fr; } }
+.c-sale img { width: 100%; max-width: 130px; margin: 0 auto; display: block; }
+.c-sale h3 { font-weight: 400; font-size: 26px; margin: 10px 0 4px; }
+.c-price { font-size: 30px; margin: 6px 0; }
+.c-price s { font-size: 18px; color: var(--c-soft); margin-left: 8px; }
+.c-badge { display: inline-block; font: 700 12px "Segoe UI", Arial, sans-serif; letter-spacing: .1em; text-transform: uppercase; background: var(--c-gold); color: #fff; padding: 3px 8px; }
+.c-facts { font: 14px "Segoe UI", Arial, sans-serif; color: var(--c-soft); padding-left: 18px; }
+.c-note { font: 15px "Segoe UI", Arial, sans-serif; color: var(--c-soft); }
+.c-locked { display: grid; gap: 12px; }
+@media (min-width: 700px) { .c-locked { grid-template-columns: 1fr 1fr; } }
+.c-locked div { border: 1px dashed var(--c-line); padding: 14px; font: 15px "Segoe UI", Arial, sans-serif; color: var(--c-soft); }
+.c-locked b { display: block; color: var(--c-ink); font-family: Georgia, serif; font-size: 17px; font-weight: 400; }
+.c-team { list-style: none; padding: 0; display: grid; gap: 14px; }
+@media (min-width: 700px) { .c-team { grid-template-columns: repeat(3, 1fr); } }
+.c-team li { background: #fbf8f2; border: 1px solid var(--c-line); padding: 16px; }
+.c-team .ini { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; background: var(--c-dark); color: #efe6d4; font-size: 18px; margin-bottom: 10px; }
+.c-team b { display: block; font-weight: 400; font-size: 18px; }
+.c-team span { font: 14px "Segoe UI", Arial, sans-serif; color: var(--c-soft); }
+.c-legal dt { font: 700 14px "Segoe UI", Arial, sans-serif; margin-top: 12px; }
+.c-legal dd { margin: 2px 0 0; }
+.c-foot { background: var(--c-dark); color: #cdbfa6; margin-top: 40px; }
+.c-foot .in { max-width: 900px; margin: 0 auto; padding: 18px 16px; font: 13px "Segoe UI", Arial, sans-serif; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.c-foot a { color: #efe6d4; }

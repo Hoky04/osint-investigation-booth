@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Kiosk : rechercher une personne</title>
+  <meta name="description" content="Kiosk, faux réseau social du jeu Dossiers OSINT : recherche de profils fictifs.">
+  <link rel="icon" href="../../assets/logos/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../sim.css">
+  <link rel="stylesheet" href="kiosk.css">
+  <script src="../../js/booth.js" defer></script>
+  <script src="../search.js" defer></script>
+</head>
+<body data-page="sim">
+  <div class="sim-banner"><span>Site fictif, créé pour un jeu d'enquête</span><a data-back data-root="../../" href="../../index.html">Retour au dossier</a></div>
+  <header class="k-top">
+    <div class="in"><a class="k-logo" href="index.html">kiosk</a></div>
+  </header>
+  <main class="k-main">
+    <section class="k-card">
+      <h1 style="margin-top:0;font-size:22px">Rechercher une personne</h1>
+      <form class="k-search" id="k-form" role="search">
+        <label for="k-q" class="sr" style="position:absolute;left:-999px">Nom ou identifiant</label>
+        <input id="k-q" type="search" placeholder="Nom ou @identifiant" autocomplete="off">
+        <button type="submit">Chercher</button>
+      </form>
+      <ul class="sim-search-results" id="k-out" aria-live="polite"></ul>
+    </section>
+  </main>
+  <p class="sim-foot">Kiosk est un réseau social fictif. Tous les profils sont inventés.</p>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      SimSearch({
+        form: "k-form", input: "k-q", output: "k-out",
+        tooShort: "Tapez au moins deux lettres.",
+        none: "Aucun profil ne correspond.",
+        index: [
+          { title: "Julien Marceau (@julien.marceau)", sub: "Bordeaux · Chef de projet chez Vendangeo", url: "jmarceau.html", keys: ["julien marceau", "julien.marceau", "marceau", "vendangeo"] },
+          { title: "Thomas Bérard (@thomas.berard)", sub: "Profil privé", keys: ["thomas berard", "thomas.berard", "berard", "vendangeo"] },
+          { title: "Claire Fontan (@cfontan)", sub: "Profil privé", keys: ["claire fontan", "cfontan", "fontan", "vendangeo"] },
+          { title: "Julie Marceau (@juliemrc)", sub: "Profil privé · Nantes", keys: ["julie marceau", "juliemrc", "marceau"] },
+          { title: "Cave Valmoreau Privée (@cave.valmoreau)", sub: "Bordeaux · Ventes privées de grands crus", url: "cave-valmoreau.html", keys: ["cave valmoreau privee", "cave.valmoreau", "valmoreau", "cave", "montclaret", "grands crus"] },
+          { title: "Victor Valmoreau (@victor.vlm)", sub: "Profil privé", keys: ["victor valmoreau", "victor.vlm", "valmoreau", "victor"] },
+          { title: "Caroline Dussaut (@caro.dsst)", sub: "Profil privé · Libourne", keys: ["caroline dussaut", "caro.dsst", "dussaut", "caroline"] },
+          { title: "Marc Seguin (@marc.seguin)", sub: "Profil privé", keys: ["marc seguin", "marc.seguin", "seguin", "marc"] },
+          { title: "Malo Brunet Officiel (@malo.flash)", sub: "Bordeaux · Grand jeu : 500 € de cartes cadeaux", url: "malo.flash.html", keys: ["malo brunet", "malo.flash", "malo", "brunet", "photographe"] },
+          { title: "Malo Brunet, compte de secours (@malo.flash.officiel)", sub: "Compte de secours de Malo", url: "malo.flash.officiel.html", keys: ["malo brunet", "malo.flash.officiel", "malo.flash", "malo", "brunet", "officiel"] },
+          { title: "Malo Brunet (@malo.brunet)", sub: "Profil privé · Lyon", keys: ["malo brunet", "malo.brunet", "malo", "brunet"] },
+          { title: "Le Hangar 9 (@hangar9)", sub: "Bordeaux · Salle de concerts", url: "hangar9.html", keys: ["hangar 9", "hangar9", "hangar", "concert", "salle"] },
+          { title: "Flash Bordeaux (@flash.bordeaux)", sub: "Bordeaux · Photographe amateur, concerts", url: "flash.bordeaux.html", keys: ["flash bordeaux", "flash.bordeaux", "flash", "photographe", "concert"] },
+          { title: "Nuit de scène (@nuit.de.scene)", sub: "Bordeaux · Photos de concerts", url: "nuit.de.scene.html", keys: ["nuit de scene", "nuit.de.scene", "nuit", "scene", "concert", "photos"] },
+          { title: "Sophie Lartigue (@sophie.lrtg)", sub: "Profil privé", keys: ["sophie lartigue", "sophie.lrtg", "lartigue", "sophie"] }
+        ]
+      });
+    });
+  </script>
+</body>
+</html>

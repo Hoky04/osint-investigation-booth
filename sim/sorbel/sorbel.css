@@ -1,0 +1,28 @@
+/* Imprimerie Sorbel : faux site d'imprimeur. */
+:root { --s-bg: #f2f2ee; --s-ink: #1f2421; --s-soft: #5f6661; --s-accent: #3c6e57; --s-line: #d8dad3; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--s-bg); color: var(--s-ink); font: 16px/1.55 "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--s-accent); }
+.s-top { background: #fafaf7; border-bottom: 4px solid var(--s-accent); }
+.s-top .in { max-width: 900px; margin: 0 auto; padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; justify-content: space-between; }
+.s-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--s-ink); font: 800 20px/1 "Segoe UI", Arial, sans-serif; text-transform: uppercase; letter-spacing: .06em; }
+.s-logo img { width: 34px; height: 34px; }
+.s-top nav { display: flex; gap: 16px; font-size: 15px; }
+.s-top nav a { color: var(--s-ink); text-decoration: none; }
+.s-top nav a[aria-current] { color: var(--s-accent); font-weight: 700; }
+.s-main { max-width: 900px; margin: 0 auto; padding: 26px 16px; }
+h1 { font-size: clamp(26px, 5.5vw, 36px); line-height: 1.2; margin: 0 0 12px; }
+h2 { font-size: 21px; margin: 28px 0 10px; }
+.s-lead { font-size: 18px; color: var(--s-soft); }
+.s-cols { display: grid; gap: 14px; }
+@media (min-width: 700px) { .s-cols { grid-template-columns: 1fr 1fr; } }
+.s-box { background: #fafaf7; border: 1px solid var(--s-line); padding: 16px; }
+.s-gallery { display: grid; gap: 18px; }
+@media (min-width: 700px) { .s-gallery { grid-template-columns: 1fr 1fr; } }
+.s-item { background: #fafaf7; border: 1px solid var(--s-line); padding: 14px; }
+.s-item svg { width: 100%; height: auto; background: #e6e6df; }
+.s-item h3 { font-size: 17px; margin: 12px 0 4px; }
+.s-item p { margin: 0; font-size: 15px; color: var(--s-soft); }
+.s-item time { font-size: 13px; color: var(--s-soft); }
+.s-foot { border-top: 1px solid var(--s-line); margin-top: 36px; }
+.s-foot .in { max-width: 900px; margin: 0 auto; padding: 16px; font-size: 13px; color: var(--s-soft); }

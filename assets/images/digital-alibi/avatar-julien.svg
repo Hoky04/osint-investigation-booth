@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Avatar de Julien Marceau : silhouette de coureur sur fond vert sauge">
+  <rect width="120" height="120" fill="#8fa98a"/>
+  <circle cx="68" cy="30" r="11" fill="#1d2422"/>
+  <path d="M64 44 50 70l14 8-6 26M62 50l20 10 10-8M52 66 34 64" fill="none" stroke="#1d2422" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

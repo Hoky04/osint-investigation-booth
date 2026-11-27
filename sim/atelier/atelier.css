@@ -1,0 +1,25 @@
+/* L'Atelier commun : faux forum de créateurs. */
+:root { --a-bg: #f3efe7; --a-card: #fcfaf6; --a-ink: #26221d; --a-soft: #6a6157; --a-accent: #4d5f2e; --a-line: #dcd4c6; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--a-bg); color: var(--a-ink); font: 16px/1.55 "Segoe UI", Roboto, Arial, sans-serif; }
+a { color: var(--a-accent); }
+.a-top { background: var(--a-accent); }
+.a-top .in { max-width: 760px; margin: 0 auto; padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; }
+.a-logo { color: #fff; text-decoration: none; font: 700 20px Georgia, serif; }
+.a-top nav a { color: #e8eedc; font-size: 14px; text-decoration: none; }
+.a-main { max-width: 760px; margin: 0 auto; padding: 16px; }
+h1 { font: 700 23px/1.25 Georgia, serif; margin: 0 0 8px; }
+.a-crumb { font-size: 13px; color: var(--a-soft); margin: 0 0 10px; }
+.a-list { list-style: none; margin: 0; padding: 0; background: var(--a-card); border: 1px solid var(--a-line); }
+.a-list li { padding: 12px 14px; border-top: 1px solid var(--a-line); }
+.a-list li:first-child { border-top: 0; }
+.a-list small { display: block; color: var(--a-soft); }
+.a-post { background: var(--a-card); border: 1px solid var(--a-line); margin-bottom: 12px; display: grid; grid-template-columns: 1fr; }
+@media (min-width: 620px) { .a-post { grid-template-columns: 150px 1fr; } }
+.a-author { padding: 12px 14px; border-bottom: 1px solid var(--a-line); background: #f6f2ea; font-size: 14px; }
+@media (min-width: 620px) { .a-author { border-bottom: 0; border-right: 1px solid var(--a-line); } }
+.a-author b { display: block; font-size: 15px; }
+.a-body { padding: 12px 14px; }
+.a-body time { display: block; color: var(--a-soft); font-size: 13px; margin-bottom: 6px; }
+.a-body p { margin: 0 0 10px; }
+.a-quote { border-left: 3px solid var(--a-line); padding-left: 10px; color: var(--a-soft); font-style: italic; }

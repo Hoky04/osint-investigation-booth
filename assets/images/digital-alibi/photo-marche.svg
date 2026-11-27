@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Photo : des étals de marché sous des auvents rayés, au bord d'un quai, un dimanche matin">
+  <rect width="600" height="340" fill="#cfd8dc"/>
+  <rect y="210" width="600" height="130" fill="#a09a8f"/>
+  <g>
+    <path d="M30 120h160l-20 40H50z" fill="#b44a2f"/><path d="M60 120h20l-6 40H62zM120 120h20l-2 40h-14z" fill="#efe6d2"/>
+    <rect x="50" y="160" width="120" height="70" fill="#6b5a45"/>
+    <circle cx="75" cy="160" r="10" fill="#d98b2b"/><circle cx="98" cy="158" r="10" fill="#9bb24a"/><circle cx="122" cy="160" r="10" fill="#c23b3b"/><circle cx="146" cy="158" r="10" fill="#d98b2b"/>
+    <path d="M230 110h170l-20 46H250z" fill="#2f6a73"/><path d="M262 110h22l-6 46h-14zM330 110h22l-2 46h-16z" fill="#efe6d2"/>
+    <rect x="250" y="156" width="130" height="74" fill="#6b5a45"/>
+    <path d="M440 120h140l-16 40H456z" fill="#b44a2f"/><rect x="456" y="160" width="108" height="70" fill="#6b5a45"/>
+  </g>
+  <path d="M0 300h600" stroke="#7d776d" stroke-width="4"/>
+</svg>

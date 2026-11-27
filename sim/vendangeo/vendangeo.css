@@ -1,0 +1,34 @@
+/* Vendangeo : faux site d'entreprise. */
+:root { --v-bg: #f6f3ee; --v-ink: #2a1f24; --v-soft: #6c5f64; --v-wine: #6b2340; --v-sage: #5d7350; --v-line: #e2dbd2; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--v-bg); color: var(--v-ink); font: 16px/1.6 "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--v-wine); }
+.v-top { background: #fbf9f6; border-bottom: 1px solid var(--v-line); }
+.v-top .in { max-width: 900px; margin: 0 auto; padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; justify-content: space-between; }
+.v-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--v-ink); font: 700 22px/1 Georgia, "Times New Roman", serif; }
+.v-brand img { width: 38px; height: 38px; }
+.v-top nav { display: flex; gap: 16px; font-size: 15px; }
+.v-top nav a { text-decoration: none; color: var(--v-ink); padding: 4px 0; }
+.v-top nav a[aria-current] { border-bottom: 2px solid var(--v-wine); }
+.v-main { max-width: 900px; margin: 0 auto; padding: 28px 16px; }
+h1 { font: 700 clamp(28px, 6vw, 40px)/1.15 Georgia, "Times New Roman", serif; margin: 0 0 14px; }
+h2 { font: 700 22px/1.25 Georgia, "Times New Roman", serif; margin: 30px 0 10px; }
+.v-lead { font-size: 19px; color: var(--v-soft); max-width: 640px; }
+.v-hero { display: grid; gap: 20px; align-items: center; }
+@media (min-width: 720px) { .v-hero { grid-template-columns: 1.2fr 1fr; } }
+.v-hero svg { width: 100%; height: auto; border-radius: 4px; }
+.v-cta { display: inline-block; background: var(--v-wine); color: #fff; text-decoration: none; padding: 12px 18px; border-radius: 3px; font-weight: 700; }
+.v-split { display: grid; gap: 18px; }
+@media (min-width: 720px) { .v-split { grid-template-columns: 1fr 1fr; } }
+.v-box { background: #fbf9f6; border: 1px solid var(--v-line); border-radius: 4px; padding: 18px; }
+.v-news { border-left: 4px solid var(--v-sage); padding: 4px 0 4px 14px; margin: 14px 0; }
+.v-news time { color: var(--v-soft); font-size: 14px; display: block; }
+.v-team { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+@media (min-width: 640px) { .v-team { grid-template-columns: 1fr 1fr; } }
+.v-team li { background: #fbf9f6; border: 1px solid var(--v-line); border-radius: 4px; padding: 16px; display: grid; grid-template-columns: 56px 1fr; gap: 12px; }
+.v-team .ini { width: 56px; height: 56px; border-radius: 4px; display: grid; place-items: center; font: 700 20px Georgia, serif; color: #fff; background: var(--v-sage); }
+.v-team b { display: block; }
+.v-team span { color: var(--v-soft); font-size: 15px; }
+.v-addr { font-size: 18px; }
+.v-foot { border-top: 1px solid var(--v-line); margin-top: 40px; }
+.v-foot .in { max-width: 900px; margin: 0 auto; padding: 18px 16px; font-size: 14px; color: var(--v-soft); }

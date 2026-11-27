@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 420" role="img" aria-label="Photo produit : bouteille bordelaise, étiquette crème à liseré doré « Château Montclaret, Pomerol, 1990 »">
+  <rect width="200" height="420" fill="#efe7d8"/>
+  <path d="M86 20h28v70c0 18 34 30 34 70v228c0 10-8 16-16 16H68c-8 0-16-6-16-16V160c0-40 34-52 34-70z" fill="#2b1d20"/>
+  <rect x="86" y="14" width="28" height="30" fill="#6b1f2a"/>
+  <rect x="60" y="200" width="80" height="120" fill="#efe4c8"/>
+  <rect x="64" y="204" width="72" height="112" fill="none" stroke="#9c7f45" stroke-width="1.5"/>
+  <text x="100" y="236" text-anchor="middle" font-family="Georgia, serif" font-size="9" letter-spacing="1" fill="#2a221a">CHÂTEAU</text>
+  <text x="100" y="254" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#2a221a">Montclaret</text>
+  <text x="100" y="272" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#6e6253">POMEROL</text>
+  <text x="100" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#2a221a">1990</text>
+</svg>

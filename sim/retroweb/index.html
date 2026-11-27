@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Rétroweb : consulter les anciennes versions d'une page</title>
+  <meta name="description" content="Rétroweb, faux service d'archives du web du jeu Dossiers OSINT.">
+  <link rel="icon" href="../../assets/logos/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../sim.css">
+  <link rel="stylesheet" href="retroweb.css">
+  <script src="../../js/booth.js" defer></script>
+  <script src="../search.js" defer></script>
+</head>
+<body data-page="sim">
+  <div class="sim-banner"><span>Site fictif, créé pour un jeu d'enquête</span><a data-back data-root="../../" href="../../scenarios/open-source-investigator/index.html">Retour au dossier</a></div>
+  <header class="r-top"><div class="in"><a class="r-logo" href="index.html">rétro<span>web</span></a><span style="font-size:13px">Les anciennes versions du web</span></div></header>
+  <main class="r-main">
+    <h1>Voir une page telle qu'elle était</h1>
+    <p>Rétroweb photographie régulièrement les pages publiques. Tapez une adresse pour voir ses captures, même si la page a changé ou disparu.</p>
+    <form class="r-search" id="r-form" role="search">
+      <label for="r-q" style="position:absolute;left:-999px">Adresse de la page</label>
+      <input id="r-q" type="search" placeholder="ex. kiosk.test/nom-du-compte" autocomplete="off" autocapitalize="off">
+      <button type="submit">Voir les captures</button>
+    </form>
+    <ul class="sim-search-results" id="r-out" aria-live="polite"></ul>
+    <p class="r-tips">Astuce : l'adresse d'un profil Kiosk s'affiche sous son nom, par exemple kiosk.test/hangar9.</p>
+  </main>
+  <p class="sim-foot">Rétroweb est un service fictif. Les captures sont inventées pour le jeu.</p>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      SimSearch({
+        form: "r-form", input: "r-q", output: "r-out",
+        tooShort: "Tapez au moins deux caractères de l'adresse.",
+        none: "Aucune capture pour cette adresse. Rétroweb cherche par adresse de page (par exemple kiosk.test/nom-du-compte ou nomdusite.test), pas par nom de personne.",
+        index: [
+          { title: "kiosk.test/malo.flash · jeudi 10 septembre 2026, 08:12", sub: "Capture n°1", url: "kiosk-malo-flash-2026-09-10.html", keys: ["kiosk.test/malo.flash", "malo.flash", "malo"] },
+          { title: "kiosk.test/malo.flash · lundi 14 septembre 2026, 07:55", sub: "Capture n°2", url: "kiosk-malo-flash-2026-09-14.html", keys: ["kiosk.test/malo.flash", "malo.flash", "malo"] },
+          { title: "malobrunet.test · mardi 1er septembre 2026, 19:03", sub: "Capture n°1", url: "malobrunet-2026-09-01.html", keys: ["malobrunet.test", "malobrunet", "malo"] },
+          { title: "malobrunet.test · dimanche 20 septembre 2026, 21:40", sub: "Capture n°2", url: "malobrunet-2026-09-20.html", keys: ["malobrunet.test", "malobrunet", "malo"] },
+          { title: "kiosk.test/hangar9 · dimanche 9 août 2026, 12:30", sub: "Capture n°1 (identique à la page actuelle pour ce post)", url: "../kiosk/hangar9.html", keys: ["kiosk.test/hangar9", "hangar9", "hangar"] }
+        ]
+      });
+    });
+  </script>
+</body>
+</html>

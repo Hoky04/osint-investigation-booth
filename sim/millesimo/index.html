@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Millesimo : l'encyclopédie des domaines et de leurs millésimes</title>
+  <meta name="description" content="Millesimo, fausse encyclopédie du vin du jeu Dossiers OSINT.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../sim.css">
+  <link rel="stylesheet" href="millesimo.css">
+  <script src="../../js/booth.js" defer></script>
+  <script src="../search.js" defer></script>
+</head>
+<body data-page="sim">
+  <div class="sim-banner"><span>Site fictif, créé pour un jeu d'enquête</span><a data-back data-root="../../" href="../../scenarios/fake-company/index.html">Retour au dossier</a></div>
+  <header class="m-top"><div class="in"><a class="m-logo" href="index.html"><img src="logo.svg" alt="" width="30" height="30">Millesimo</a><nav><a href="index.html">Rechercher</a></nav></div></header>
+  <main class="m-main">
+    <h1>Millesimo</h1>
+    <p class="m-sub">Les fiches de plus de 3 000 domaines et maisons de négoce du Bordelais, rédigées par des passionnés et vérifiées auprès des propriétés.</p>
+    <form class="m-search" id="m-form" role="search">
+      <label for="m-q" style="position:absolute;left:-999px">Domaine, château ou maison de négoce</label>
+      <input id="m-q" type="search" placeholder="Domaine, château ou maison de négoce" autocomplete="off">
+      <button type="submit">Chercher</button>
+    </form>
+    <ul class="sim-search-results" id="m-out" aria-live="polite"></ul>
+  </main>
+  <p class="sim-foot">Millesimo est une encyclopédie fictive. Ses fiches sont inventées pour le jeu.</p>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      SimSearch({
+        form: "m-form", input: "m-q", output: "m-out",
+        tooShort: "Tapez au moins deux lettres.",
+        none: "Aucune fiche pour cette recherche. Millesimo recense les domaines et les maisons de négoce du Bordelais, y compris celles qui ont disparu.",
+        index: [
+          { title: "Château Montclaret", sub: "Pomerol · domaine créé en 1995", url: "chateau-montclaret.html", keys: ["montclaret", "chateau montclaret", "pomerol"] },
+          { title: "Pomerol (appellation)", sub: "Fiche en cours de rédaction", keys: ["pomerol"] },
+          { title: "Négoce bordelais aux Chartrons (histoire)", sub: "Fiche en cours de rédaction", keys: ["chartrons", "negoce", "negociant"] }
+        ]
+      });
+    });
+  </script>
+</body>
+</html>

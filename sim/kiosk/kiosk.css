@@ -1,0 +1,36 @@
+/* Kiosk : faux réseau social. */
+:root { --k-bg: #f5f4ef; --k-card: #fcfbf8; --k-ink: #1d2422; --k-soft: #5b6662; --k-accent: #22615f; --k-line: #dedbd2; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--k-bg); color: var(--k-ink); font: 16px/1.5 "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--k-accent); }
+.k-top { background: var(--k-card); border-bottom: 1px solid var(--k-line); }
+.k-top .in { max-width: 640px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.k-logo { font: 800 24px/1 Georgia, "Times New Roman", serif; color: var(--k-accent); text-decoration: none; letter-spacing: -.02em; }
+.k-logo::first-letter { font-style: italic; }
+.k-top nav a { font-size: 14px; text-decoration: none; color: var(--k-soft); margin-left: 14px; }
+.k-main { max-width: 640px; margin: 0 auto; padding: 16px; }
+.k-card { background: var(--k-card); border: 1px solid var(--k-line); border-radius: 6px; padding: 16px; margin-bottom: 14px; }
+.k-profile { display: grid; grid-template-columns: 76px 1fr; gap: 14px; align-items: center; }
+.k-avatar { width: 76px; height: 76px; border-radius: 50%; }
+.k-name { font-size: 21px; font-weight: 700; margin: 0; }
+.k-handle { color: var(--k-soft); margin: 0; font-size: 15px; }
+.k-bio { margin: 14px 0 8px; }
+.k-facts { display: flex; flex-wrap: wrap; gap: 4px 16px; color: var(--k-soft); font-size: 14px; margin: 0; padding: 0; list-style: none; }
+.k-facts strong { color: var(--k-ink); }
+.k-tabs { display: flex; gap: 18px; border-bottom: 1px solid var(--k-line); margin: 4px 0 14px; font-size: 15px; }
+.k-tabs span { padding: 8px 0; color: var(--k-soft); }
+.k-tabs span.on { color: var(--k-ink); font-weight: 700; border-bottom: 3px solid var(--k-accent); }
+.k-post header { display: flex; gap: 10px; align-items: center; margin-bottom: 8px; }
+.k-post header img { width: 40px; height: 40px; border-radius: 50%; }
+.k-post .who { font-weight: 700; font-size: 15px; line-height: 1.2; }
+.k-post time { display: block; color: var(--k-soft); font-size: 13px; font-weight: 400; }
+.k-post p { margin: 0 0 10px; }
+.k-photo { border-radius: 4px; border: 1px solid var(--k-line); width: 100%; height: auto; margin-bottom: 10px; }
+.k-stats { color: var(--k-soft); font-size: 13px; display: flex; gap: 16px; }
+.k-comment { background: var(--k-bg); border-radius: 4px; padding: 8px 10px; margin-top: 10px; font-size: 14px; }
+.k-comment b { display: block; font-size: 13px; }
+.k-search { display: flex; gap: 8px; }
+.k-search input { flex: 1; min-width: 0; padding: 11px 12px; font-size: 16px; border: 1px solid var(--k-line); border-radius: 4px; }
+.k-search button { padding: 11px 16px; font-size: 15px; font-weight: 700; color: #fff; background: var(--k-accent); border: 0; border-radius: 4px; cursor: pointer; }
+.k-private { color: var(--k-soft); font-size: 14px; }
+.k-url { margin: 10px 0 0; font: 13px "Courier New", Courier, monospace; color: var(--k-soft); }

@@ -1,0 +1,42 @@
+/* Foulée : fausse appli de course à pied. */
+:root { --f-bg: #f3f1ec; --f-card: #fbfaf7; --f-ink: #22201d; --f-soft: #6a645c; --f-accent: #b4501f; --f-dark: #2a2724; --f-line: #e0dcd3; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--f-bg); color: var(--f-ink); font: 16px/1.5 "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--f-accent); }
+.f-top { background: var(--f-dark); color: #f3f1ec; }
+.f-top .in { max-width: 680px; margin: 0 auto; padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; }
+.f-logo { color: #f3f1ec; text-decoration: none; font: 800 21px/1 "Trebuchet MS", "Segoe UI", sans-serif; letter-spacing: .04em; text-transform: uppercase; display: flex; align-items: center; gap: 8px; }
+.f-logo svg { width: 26px; height: 26px; }
+.f-top nav a { color: #e9e2d6; font-size: 14px; text-decoration: none; }
+.f-main { max-width: 680px; margin: 0 auto; padding: 16px; }
+.f-card { background: var(--f-card); border: 1px solid var(--f-line); border-radius: 6px; padding: 16px; margin-bottom: 14px; }
+h1 { font: 800 24px/1.2 "Trebuchet MS", "Segoe UI", sans-serif; margin: 0 0 4px; }
+h2 { font: 700 18px/1.25 "Trebuchet MS", "Segoe UI", sans-serif; margin: 0 0 10px; }
+.f-sub { color: var(--f-soft); margin: 0; font-size: 15px; }
+.f-badge { display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; border: 1.5px solid var(--f-accent); color: var(--f-accent); padding: 1px 6px; border-radius: 3px; }
+.f-head { display: grid; grid-template-columns: 64px 1fr; gap: 14px; align-items: center; }
+.f-head img { width: 64px; height: 64px; border-radius: 6px; }
+.f-kpis { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 14px 0 0; }
+.f-kpis div { background: var(--f-bg); border-radius: 4px; padding: 10px; }
+.f-kpis b { display: block; font: 800 20px/1.1 "Trebuchet MS", "Segoe UI", sans-serif; }
+.f-kpis span { color: var(--f-soft); font-size: 13px; }
+@media (min-width: 560px) { .f-kpis { grid-template-columns: repeat(4, 1fr); } }
+.f-list { list-style: none; margin: 0; padding: 0; }
+.f-list li { border-top: 1px solid var(--f-line); padding: 12px 0; }
+.f-list li:first-child { border-top: 0; }
+.f-list .when { color: var(--f-soft); font-size: 13px; display: block; }
+.f-list .name { font-weight: 700; }
+.f-list .nums { font-size: 14px; color: var(--f-soft); }
+.f-list a.more { display: inline-block; margin-top: 6px; font-weight: 700; font-size: 15px; }
+.f-map { width: 100%; height: auto; border-radius: 4px; border: 1px solid var(--f-line); background: #e8e4da; }
+.f-legend { font-size: 13px; color: var(--f-soft); margin: 6px 0 0; }
+table.f-splits { width: 100%; border-collapse: collapse; font-size: 15px; }
+.f-splits th, .f-splits td { text-align: left; padding: 9px 6px; border-top: 1px solid var(--f-line); vertical-align: top; }
+.f-splits th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--f-soft); border-top: 0; }
+.f-splits td:first-child { font-variant-numeric: tabular-nums; font-weight: 700; white-space: nowrap; }
+.f-splits tr.pause td { background: #f6e5d8; }
+.f-search { display: flex; gap: 8px; }
+.f-search input { flex: 1; min-width: 0; padding: 11px 12px; font-size: 16px; border: 1px solid var(--f-line); border-radius: 4px; }
+.f-search button { padding: 11px 16px; font-size: 15px; font-weight: 700; color: #fff; background: var(--f-accent); border: 0; border-radius: 4px; cursor: pointer; }
+.k-private { color: var(--f-soft); font-size: 14px; }
+.f-device { font-size: 14px; color: var(--f-soft); margin: 10px 0 0; }
